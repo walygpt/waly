@@ -1,0 +1,20 @@
+{
+  "name": "والي - خدمات منزلية حسب الطلب",
+  "short_name": "والي",
+  "description": "خدمات منزلية احترافية في متناول يدك",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#262626",
+  "theme_color": "#262626",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

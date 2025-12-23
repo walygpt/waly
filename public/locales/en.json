@@ -1,0 +1,28 @@
+{
+  "app_name": "WALY",
+  "login": "Login",
+  "signup": "Sign Up",
+  "dashboard": "Dashboard",
+  "service_categories": {
+    "plumber": "Plumber",
+    "electrician": "Electrician",
+    "carpenter": "Carpenter",
+    "technician": "Technician",
+    "select_category": "Select Service Category"
+  },
+  "errors": {
+    "required_field": "This field is required.",
+    "no_service_selected": "You must select at least one service category to complete registration.",
+    "payment_failed": "Payment failed. Please try again.",
+    "ai_analysis_error": "Error analyzing request. Please provide more details or try again later."
+  },
+  "success": {
+    "payment_complete": "Payment completed successfully!",
+    "job_completed": "Job marked as completed."
+  },
+  "general": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "loading": "Loading..."
+  }
+}

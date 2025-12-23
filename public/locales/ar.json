@@ -1,0 +1,28 @@
+{
+  "app_name": "والي",
+  "login": "تسجيل الدخول",
+  "signup": "إنشاء حساب",
+  "dashboard": "لوحة التحكم",
+  "service_categories": {
+    "plumber": "سباك",
+    "electrician": "كهربائي",
+    "carpenter": "نجار",
+    "technician": "فني",
+    "select_category": "اختر فئة الخدمة"
+  },
+  "errors": {
+    "required_field": "هذا الحقل مطلوب.",
+    "no_service_selected": "يجب عليك اختيار فئة خدمة واحدة على الأقل لإكمال التسجيل.",
+    "payment_failed": "فشل الدفع. يرجى المحاولة مرة أخرى.",
+    "ai_analysis_error": "خطأ في تحليل الطلب. يرجى تقديم المزيد من التفاصيل أو المحاولة لاحقًا."
+  },
+  "success": {
+    "payment_complete": "تم الدفع بنجاح!",
+    "job_completed": "تم وضع علامة على المهمة كمكتملة."
+  },
+  "general": {
+    "confirm": "تأكيد",
+    "cancel": "إلغاء",
+    "loading": "جاري التحميل..."
+  }
+}
